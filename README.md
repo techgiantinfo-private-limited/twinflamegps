@@ -1,78 +1,154 @@
-# 🔮 Twin Flame GPS – Personal Growth & Spiritual Guidance Platform
 
-**Website:** https://twinflamegps.com/
+<div align="left">
 
----
+  <h1>Twin Flame GPS</h1>
 
-## 📌 Project Overview
+  <p>
+    <a href="https://twinflamegps.com/" target="_blank">🌐 Visit Website</a>
+  </p>
 
-**Twin Flame GPS** is a content-driven WordPress website built to support personal growth, spiritual awakening, and transformational journeys. The platform presents books, personal stories, and guidance content in a calm, inspiring, and emotionally engaging digital experience.
+  <img src="https://img.shields.io/badge/Platform-WordPress-blue?style=flat-square" alt="WordPress">
+  <img src="https://img.shields.io/badge/Page%20Builder-Elementor-purple?style=flat-square" alt="Elementor">
+  <img src="https://img.shields.io/badge/Project-Self--Development%20%26%20Spirituality-green?style=flat-square" alt="Project Type">
 
-The primary goal was to create a visually appealing and easy-to-manage website that reflects authenticity, trust, and clarity while guiding visitors toward meaningful engagement and actions.
 
----
+  <p><strong>Platform:</strong> WordPress</p>
+  <p><strong>Page Builder:</strong> Elementor</p>
 
-## 🚀 Key Features & Custom Development
+</div>
 
-### 📖 Content & Storytelling Presentation
-- Structured pages for books, transformations, and personal stories  
-- Clear content hierarchy for long-form, narrative-driven content  
-- Emotionally aligned layouts that enhance readability and engagement  
+<hr>
 
-### 🎨 Elementor-Based Custom Design
-- Fully custom page layouts built with Elementor  
-- Consistent typography, spacing, and color palette  
-- Design focused on calm, clarity, and inspiration  
+<h2>📌 Project Brief</h2>
 
-### 📩 Lead Generation & User Engagement
-- Clear call-to-action placement (Schedule, Contact, Books)  
-- Optimised contact and enquiry sections  
-- User-friendly navigation to guide visitors through key journeys  
+<p>
+  Twin Flame GPS is a WordPress site which provides information and resources on self-development and spirituality. It utilises compelling, and emotive information including books, transformation and narrative based information.
+</p>
 
-### 📱 Responsive & Performance-Optimised
-- Fully responsive across desktop, tablet, and mobile  
-- Optimised images and assets for fast loading  
-- Smooth scrolling and intuitive navigation  
+<p>
+  The key focus was to develop a beautiful, yet easily administered site which conveyed a sense of authenticity and transparency. This was then used to encourage valuable interaction and behaviour.
+</p>
 
----
+<hr>
 
-## 🏢 Business & Brand Context
+<h2>⚙️ Feature & Bespoke Development</h2>
 
-Twin Flame GPS is designed as a **personal and transformational brand**, offering spiritual insights, written works, and guidance experiences rooted in authenticity and lived experience.
+<h3>📖 Information & Narratives</h3>
 
-The platform supports:
-- Author and book promotion  
-- Personal transformation stories  
-- Spiritual guidance and coaching journeys  
-- Trust-based audience engagement  
+<ul>
+  <li>Pages highlighting books, transformation and stories.</li>
+  <li>Good visual structure for extensive narrative information.</li>
+  <li>Designed to be both visually and emotionally congruent for optimum information consumption.</li>
+</ul>
 
-The website design reflects **emotional depth, clarity, and trust**, avoiding clutter and focusing on meaningful connection rather than aggressive promotion.
+<h3>🎨 Bespoke Elementor Design</h3>
 
----
+<ul>
+  <li>Custom pages created using Elementor</li>
+  <li>Uniform font, line-spacing and colour scheme</li>
+  <li>Soft, clear and inspirational aesthetic.</li>
+</ul>
 
-## 🧰 Technical Stack
+<h3>📩 Lead Generation and Interaction</h3>
 
-- **Platform:** WordPress  
-- **Page Builder:** Elementor  
-- **Frontend:** HTML, CSS  
-- **Design:** Custom Elementor layouts  
-- **Forms:** Contact & enquiry handling  
-- **Performance:** Optimised for speed and mobile usability  
+<ul>
+  <li>Well positioned ‘book’, ‘contact’ and ‘schedule’ functionality</li>
+  <li>Effectively developed contact and enquiriy functionality</li>
+  <li>Easy to follow interactive functionality</li>
+</ul>
 
----
+<h3>📱 Responsive and Optimised</h3>
 
-## 🎯 Outcome
+<ul>
+  <li>Fully responsive for desktop, tablet and mobile</li>
+  <li>High quality optimised image and asset files</li>
+  <li>Efficient scroll and interactive functionality</li>
+</ul>
 
-The final result is a polished WordPress website that:
+<hr>
 
-- Presents spiritual and personal content with clarity and emotion  
-- Builds trust through thoughtful design and storytelling  
-- Encourages meaningful visitor engagement  
-- Is easy for the client to manage and update  
-- Provides a scalable foundation for future content and offerings  
+<h2>🏢 Business & Brand Background</h2>
 
----
+<p>
+  As a self-development and transformation brand, Twin Flame GPS provides information and experiences relating to spirituality. All this is underpinned by authenticity and real life experience.
+</p>
 
-👤 **Author**  
-Developed by **TechGiantInfo Private Limited**  
-For portfolio and demonstration purposes.
+<p>This includes:</p>
+
+<ul>
+  <li>Advocating authors and their books</li>
+  <li>Transformational narratives</li>
+  <li>Spirituality information and coaching</li>
+  <li>Generating trust in interaction with an audience.</li>
+</ul>
+
+<p>
+  The design conveys emotion, clarity and trust. Unlike more pushy brands, it does not become over-complicated and instead concentrates on facilitating valuable interaction.
+</p>
+
+<hr>
+
+<h2>🛠️ Technology Used</h2>
+
+<table>
+  <tr>
+    <th>Technology</th>
+    <th>Details</th>
+  </tr>
+  <tr>
+    <td>Platform</td>
+    <td>WordPress</td>
+  </tr>
+  <tr>
+    <td>Page Builder</td>
+    <td>Elementor</td>
+  </tr>
+  <tr>
+    <td>Front-end</td>
+    <td>HTML / CSS</td>
+  </tr>
+  <tr>
+    <td>Design</td>
+    <td>Bespoke Elementor</td>
+  </tr>
+  <tr>
+    <td>Functionality</td>
+    <td>Contact and enquiriy</td>
+  </tr>
+  <tr>
+    <td>Performance</td>
+    <td>Optimised for speed and responsiveness</td>
+  </tr>
+</table>
+
+<hr>
+
+<h2>🚀 Deliverable</h2>
+
+<p>The resulting WordPress site effectively:</p>
+
+<ul>
+  <li>Conveys spirituality and self-development information in a clear and emotive manner.</li>
+  <li>Generates trust via its considered design and information provision.</li>
+  <li>Promotes valuable interaction.</li>
+  <li>Can easily be administered by the client.</li>
+  <li>And can further develop to allow additional information and product provision to occur.</li>
+</ul>
+
+<hr>
+
+<h2>👤 Author</h2>
+
+<p><strong>TechGiantInfo Private Limited</strong></p>
+
+<p>
+  <em>For portfolio and exemplar purposes.</em>
+</p>
+
+<div align="left">
+
+  <hr>
+
+  <a href="https://twinflamegps.com/" target="_blank">🌐 Visit Twin Flame GPS Website</a>
+
+</div>
